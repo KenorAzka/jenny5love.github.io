@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>FOR MY LOVEE</title>
+    <link rel="stylesheet" href="./style.css" />
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Italianno&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+    </style>
+  </head>
+  <body>
+    <audio id="background-audio" loop >
+      <source src="song.mp3" type="audio/mp3" />
+      Your browser does not support the audio element.
+    </audio>
+
+    <canvas id="heart"></canvas>
+    <h1
+      id="heart-text"
+      style="
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        font-family: Italianno;
+        letter-spacing: 5px;
+        font-size: 2em;
+        opacity: 0;
+        text-align: center;
+        transition: opacity 0.5s;
+      "
+    >
+      JENNYVIVE
+    </h1>
+
+    <script src="./script.js"></script>
+<script>
+  document.body.addEventListener('click', function() {
+    var audio = document.getElementById('background-audio');
+    audio.play().catch(function(error) {
+      console.log("Gagal memutar audio:", error);
+    });
+  });
+</script>
+  </body>
+</html>
